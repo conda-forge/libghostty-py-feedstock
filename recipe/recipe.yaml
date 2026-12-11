@@ -1,5 +1,5 @@
 context:
-  version: "0.3.2"
+  version: "0.3.3"
 
 package:
   name: libghostty-py
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/davidbrochart/libghostty-py/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 360bcb8dca3b19de0ce84037515938bd41154a0f98daaec8a06b06c7d18c971e
+  sha256: bad4251a30703684dae7580988e062dad09dfcb13e8b95968783897405fa0ddc
 
 build:
   number: 0
